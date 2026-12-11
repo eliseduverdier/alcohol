@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlcoTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="app-name">AlcoTrack</span>
+    <span id="year-label"></span>
+  </header>
+
+  <div class="canvas-wrap">
+    <canvas id="cal"></canvas>
+  </div>
+
+  <dialog id="modal">
+    <h2 id="modal-date"></h2>
+
+    <div id="view-entry">
+      <label for="units-input">Unités d'alcool</label>
+      <input id="units-input" type="number" inputmode="numeric" min="0" max="99" placeholder="0">
+      <div class="btn-row">
+        <button id="btn-cancel">Annuler</button>
+        <button id="btn-confirm" disabled>Valider</button>
+      </div>
+      <button id="btn-delete">Effacer cette journée</button>
+    </div>
+
+    <div id="view-confirm" hidden>
+      <p>Effacer la valeur pour ce jour ?</p>
+      <div class="btn-row">
+        <button id="btn-confirm-cancel">Annuler</button>
+        <button id="btn-confirm-delete" class="danger">Effacer</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
